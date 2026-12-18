@@ -1,0 +1,21 @@
+# Ket qua dong goi
+dist/
+payload/
+payload.zip
+build.log
+build.ok
+# Python / he thong
+__pycache__/
+*.pyc
+*.bak*
+.DS_Store
+Thumbs.db
+# Du lieu nguoi dung, model (khong bao gio dua len)
+voices/
+outputs/
+models/
+webview/
+logs/
+*.wav
+*.mp3
+*.flac

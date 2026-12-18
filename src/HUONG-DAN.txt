@@ -1,0 +1,19 @@
+BAMBOO VOICE 1.0 - HUONG DAN NHANH
+
+CAI DAT TREN MAY MOI
+- Chay file BambooVoice-Setup-1.0.0.exe, chon thu muc (nen chon o D:/E:), bam "Cai dat".
+- Can Internet: bo cai tu tai Python, PyTorch va model giong noi (~8-10 GB), mat 15-40 phut.
+- Neu Windows hien "Windows protected your PC": bam "More info" (Thong tin them) > "Run anyway" (Van chay).
+
+SU DUNG
+- Mo bang bieu tuong "BAMBOO Voice" tren Desktop / Start Menu.
+- Ung dung chay o khay he thong (goc phai Taskbar). Dong cua so van chay ngam;
+  bam dup bieu tuong khay de mo lai. Tat han: nut "Thoat ung dung" trong app hoac chuot phai bieu tuong khay > Thoat.
+- Giong da luu: thu muc voices\   |   File da tao: thu muc outputs\ (doi sang o khac trong Cai dat > Dung luong o dia)
+- Chia se giong sang may khac: Thu vien giong > ... > Xuat file giong (.zip); may kia bam "Nhap giong".
+
+KHI GAP LOI
+- Xem thu muc logs\, hoac chay "OmniVoice Studio (console).bat" de xem loi truc tiep.
+- Du phong neu bieu tuong khong mo duoc: bam dup "OmniVoice Studio.vbs".
+- Sua loi moi truong / cap nhat thu vien: chay update.bat (can Internet).
+- Go cai dat: Settings > Apps > BAMBOO Voice (co tuy chon giu lai giong da luu).

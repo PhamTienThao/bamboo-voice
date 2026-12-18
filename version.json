@@ -1,0 +1,11 @@
+{
+  "version": "1.0.1",
+  "date": "2026-12-18",
+  "notes": [
+    "Tự nhận bản cập nhật từ GitHub: báo khi có bản mới, bấm xác nhận là tự tải và cài (Windows và Mac)",
+    "Tự chạy thử bản mới trước khi cài, sao lưu bản cũ, có nút Quay về bản trước",
+    "Tự tối ưu dung lượng phần mềm, bỏ các phần không dùng (khoảng 4,5 GB)",
+    "Lịch sử: nút Xem chi tiết mở lại toàn bộ nội dung kèm thẻ cảm xúc"
+  ],
+  "min_launcher": "1.0.0"
+}

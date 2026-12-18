@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAMBOO Voice</title>
+<link rel="icon" href="/static/favicon.png?v=101a" type="image/png">
+<link rel="stylesheet" href="/static/app.css?v=101a">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <img class="brand-logo" src="/static/logo.png?v=101a" alt="BAMBOO Voice">
+      <div><b>BAMBOO Voice</b><small>Giọng nói AI tiếng Việt · bản 1.0.1</small></div>
+    </div>
+    <nav class="nav">
+      <a href="#/doc" data-page="doc"><i data-icon="type"></i><span>Đọc văn bản</span></a>
+      <a href="#/clone" data-page="clone"><i data-icon="mic"></i><span>Nhân bản giọng</span></a>
+      <a href="#/design" data-page="design"><i data-icon="sparkles"></i><span>Thiết kế giọng</span></a>
+      <a href="#/batch" data-page="batch"><i data-icon="layers"></i><span>Tạo hàng loạt</span></a>
+      <a href="#/editor" data-page="editor"><i data-icon="wave"></i><span>Sửa âm thanh</span></a>
+      <a href="#/denoise" data-page="denoise"><i data-icon="denoise"></i><span>Lọc ồn</span></a>
+      <div class="nav-sep"></div>
+      <a href="#/library" data-page="library"><i data-icon="users"></i><span>Thư viện giọng</span><em class="count" id="navVoiceCount">0</em></a>
+      <a href="#/queue" data-page="queue"><i data-icon="queue"></i><span>Hàng đợi</span><em class="count hidden" id="navQueueCount">0</em></a>
+      <a href="#/history" data-page="history"><i data-icon="clock"></i><span>Lịch sử</span></a>
+      <a href="#/settings" data-page="settings"><i data-icon="gear"></i><span>Cài đặt</span></a>
+    </nav>
+    <div class="side-foot">
+      <div class="sys" id="sys">
+        <div class="sys-row"><span class="dot busy" id="sysDot"></span><b id="sysStatus">Đang kết nối…</b></div>
+        <div class="dev" id="sysDev"></div>
+        <div class="q hidden" id="sysQueue"></div>
+      </div>
+      <button class="btn sm ghost quit" id="quitBtn" title="Tắt hẳn BAMBOO Voice (giải phóng bộ nhớ GPU)"><i data-icon="power"></i><span>Thoát ứng dụng</span></button>
+    </div>
+  </aside>
+  <main class="main" id="main">
+    <section class="page" id="page-doc"></section>
+    <section class="page hidden" id="page-clone"></section>
+    <section class="page hidden" id="page-design"></section>
+    <section class="page hidden" id="page-batch"></section>
+    <section class="page hidden" id="page-editor"></section>
+    <section class="page hidden" id="page-denoise"></section>
+    <section class="page hidden" id="page-library"></section>
+    <section class="page hidden" id="page-queue"></section>
+    <section class="page hidden" id="page-history"></section>
+    <section class="page hidden" id="page-settings"></section>
+    <div id="pframes"></div>
+  </main>
+</div>
+<div class="toasts" id="toasts"></div>
+<script src="/static/core.js?v=101a"></script>
+<script src="/static/app.js?v=101a"></script>
+<script src="/static/editor.js?v=101a"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+OMNIVOICE STUDIO CHO MAC - HUONG DAN NHANH
+
+YEU CAU
+- Mac chip Apple (M1, M2, M3, M4...). Mac chip Intel KHONG chay duoc.
+- macOS 13 tro len (khuyen nghi). RAM tu 16 GB (8 GB van chay nhung cham).
+- O dia trong it nhat 15 GB. Can Internet o lan cai dau tien.
+- Nen cai Google Chrome (hoac Edge / Brave / Coc Coc) de app mo thanh cua so rieng gon gang.
+  Khong co thi app mo bang Safari.
+
+CAI DAT
+1. Giai nen file .zip -> duoc "BAMBOO Voice.app".
+2. Keo "BAMBOO Voice.app" vao thu muc Applications (Ung dung).
+3. Mo app lan dau. Vi app chua duoc Apple ky, macOS se chan:
+   - macOS 15 tro len: bam "Done" (Xong) -> mo System Settings (Cai dat he thong)
+     > Privacy & Security (Quyen rieng tu & Bao mat) > keo xuong, bam "Open Anyway" (Van mo) > nhap mat khau may.
+   - macOS 14 tro xuong: chuot phai (hoac Control + bam) vao app > Open (Mo) > Open.
+   - Hoac mo Terminal, dan lenh sau roi Enter:
+       xattr -cr "/Applications/BAMBOO Voice.app"
+4. App hien bang chao -> bam "Cai dat". Cua so Terminal mo ra va tu tai Python, PyTorch, model
+   (~8-10 GB, 15-40 phut). Khong tat Terminal cho toi khi bao "CAI DAT XONG" - app se tu mo.
+   Neu mat mang giua chung: mo lai app, bam "Cai dat" de tai tiep (phan da tai duoc giu lai).
+
+SU DUNG
+- Mo "BAMBOO Voice" trong Applications / Launchpad (co the keo vao Dock).
+- Dong cua so app thi may chu van chay ngam -> mo lai app la vao ngay.
+  Tat han: nut "Thoat ung dung" o goc duoi ben trai trong app.
+- Du lieu nam trong thu muc ca nhan: ~/OmniVoice  (Finder > Go > Home > OmniVoice)
+    voices/   giong da luu        outputs/  file da tao        logs/  nhat ky loi
+- Mac chay bang GPU cua chip Apple. Toc do tuy chip va RAM; lan tao giong dau tien sau khi mo app se cham hon mot chut.
+
+CHUYEN GIONG TU MAY WINDOWS SANG
+- May Windows: Thu vien giong > ... > Xuat file giong (.zip).  May Mac: Thu vien giong > Nhap giong.
+
+CAP NHAT BAN MOI
+- Thay app cu trong Applications bang app moi roi mo len. Giao dien tu cap nhat,
+  KHONG phai tai lai model, giong va file da tao duoc giu nguyen.
+
+KHI GAP LOI
+- Xem ~/OmniVoice/logs (studio.log, console-err.log) va ~/OmniVoice/install.log.
+- Cai lai / sua loi moi truong: xoa file ~/OmniVoice/models.ok roi mo lai app -> bam "Cai dat"
+  (dung lai file da tai, nhanh hon lan dau).
+- Go cai dat: xoa app trong Applications va thu muc ~/OmniVoice (nho sao luu voices/ va outputs/ neu can).
