@@ -1,11 +1,9 @@
 {
-  "version": "1.0.1",
-  "date": "2026-12-18",
+  "version": "1.0.2",
+  "date": "2026-12-19",
   "notes": [
-    "Tự nhận bản cập nhật từ GitHub: báo khi có bản mới, bấm xác nhận là tự tải và cài (Windows và Mac)",
-    "Tự chạy thử bản mới trước khi cài, sao lưu bản cũ, có nút Quay về bản trước",
-    "Tự tối ưu dung lượng phần mềm, bỏ các phần không dùng (khoảng 4,5 GB)",
-    "Lịch sử: nút Xem chi tiết mở lại toàn bộ nội dung kèm thẻ cảm xúc"
+    "Sửa lỗi: bấm biểu tượng BAMBOO Voice không mở được app khi bản trước bị treo (cần đóng gói lại bộ cài để có trình khởi động mới)",
+    "Sửa lỗi: tối ưu model OmniVoice float16 thất bại và lặp lại mỗi lần khởi động làm mở app chậm"
   ],
   "min_launcher": "1.0.0"
 }

@@ -1,7 +1,7 @@
 # Dong goi bo cai BAMBOO Voice thanh 1 file .exe (chay tren Windows, khong can cai them gi)
 $ErrorActionPreference = 'Stop'
 $B = Split-Path -Parent $MyInvocation.MyCommand.Path
-$Ver = '1.0.1'
+$Ver = '1.0.2'
 Start-Transcript -Path (Join-Path $B 'build.log') | Out-Null
 try {
     $csc = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'

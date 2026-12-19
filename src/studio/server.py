@@ -52,7 +52,7 @@ from starlette.responses import FileResponse, JSONResponse, Response  # noqa: E4
 from starlette.routing import Mount, Route  # noqa: E402
 from starlette.staticfiles import StaticFiles  # noqa: E402
 
-APP_VERSION = "1.0.1"
+APP_VERSION = "1.0.2"
 
 
 def _code_stamp():

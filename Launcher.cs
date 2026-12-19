@@ -12,7 +12,7 @@ using System.Windows.Forms;
 
 [assembly: System.Reflection.AssemblyTitle("BAMBOO Voice")]
 [assembly: System.Reflection.AssemblyProduct("BAMBOO Voice")]
-[assembly: System.Reflection.AssemblyVersion("1.0.1.0")]
+[assembly: System.Reflection.AssemblyVersion("1.0.2.0")]
 
 namespace OmniVoiceStudio
 {
@@ -33,8 +33,14 @@ namespace OmniVoiceStudio
                 if (!created)
                 {
                     // Da co mot ban dang chay -> chi mo cua so
-                    if (WaitServer(3)) OpenWindow();
-                    return;
+                    if (WaitServer(8)) { OpenWindow(); return; }
+                    // Ban kia bi treo (con giu khoa nhung may chu khong tra loi) -> tat no roi khoi dong lai tu dau
+                    int me = Process.GetCurrentProcess().Id;
+                    foreach (Process p in Process.GetProcessesByName(Path.GetFileNameWithoutExtension(Application.ExecutablePath)))
+                    {
+                        try { if (p.Id != me) { p.Kill(); p.WaitForExit(5000); } } catch { }
+                    }
+                    try { if (!m.WaitOne(8000)) return; } catch (AbandonedMutexException) { }
                 }
                 Application.Run(new TrayApp());
             }
@@ -293,7 +299,7 @@ namespace OmniVoiceStudio
             catch { return ""; }
         }
 
-        const string LauncherVersion = "1.0.1";
+        const string LauncherVersion = "1.0.2";
 
         // Vua cap nhat tu GitHub (con file update_pending.json) ma may chu chet -> chep studio.prev ve, chay lai ban cu.
         bool RollbackUpdate()

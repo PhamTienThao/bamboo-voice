@@ -172,7 +172,7 @@ def convert_fp16(model_dir, status=None):
     save_file(tensors, tmp, metadata=meta)
     del tensors
     gc.collect()
-    if _st_dtype(tmp) != "F16" or os.path.getsize(tmp) < before // 3:
+    if _st_dtype(tmp) in (None, "F32") or os.path.getsize(tmp) < before // 3:
         os.remove(tmp)
         raise RuntimeError("File model float16 khong hop le")
     os.replace(tmp, mp)

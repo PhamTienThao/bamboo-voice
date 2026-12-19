@@ -15,13 +15,13 @@ using Microsoft.Win32;
 
 [assembly: AssemblyTitle("Cài đặt BAMBOO Voice")]
 [assembly: AssemblyProduct("BAMBOO Voice")]
-[assembly: AssemblyVersion("1.0.1.0")]
+[assembly: AssemblyVersion("1.0.2.0")]
 
 namespace OmniVoiceSetup
 {
     static class Program
     {
-        public const string Version = "1.0.1";
+        public const string Version = "1.0.2";
         [STAThread]
         static void Main()
         {
